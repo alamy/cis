@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Perfil Comportamental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Tela de Introdução -->
+        <div id="introScreen" class="screen active">
+            <div class="intro-content">
+                <!-- Logomarca -->
+                <div class="intro-logo">
+                    <img src="logo.png" alt="Loja Flaviano Mendes de Oliveira Nº 43" title="Loja Flaviano Mendes de Oliveira Nº 43">
+                </div>
+                
+                <div class="intro-header">
+                    <h1>Avaliação de Perfil Comportamental</h1>
+                    <p class="subtitle">Descubra seu perfil comportamental único</p>
+                </div>
+
+                <div class="intro-loja-info">
+                    <span>Loja Flaviano Mendes de Oliveira Nº 43</span>
+                </div>
+                
+                <div class="intro-description">
+                    <p>Esta avaliação ajudará você a compreender melhor seu perfil comportamental, identificando seus pontos fortes e características predominantes.</p>
+                    <p>O processo leva aproximadamente <strong>5 minutos</strong> e consiste em <strong>10 perguntas</strong> sobre suas preferências profissionais e comportamentais.</p>
+                </div>
+
+                <div class="intro-profiles">
+                    <h3>Perfis Avaliados:</h3>
+                    <div class="profiles-grid">
+                        <div class="profile-badge executor">
+                            <span class="profile-icon">⚡</span>
+                            <span>Executor</span>
+                        </div>
+                        <div class="profile-badge criativo">
+                            <span class="profile-icon">💡</span>
+                            <span>Criativo</span>
+                        </div>
+                        <div class="profile-badge analitico">
+                            <span class="profile-icon">📊</span>
+                            <span>Analítico</span>
+                        </div>
+                        <div class="profile-badge comunicador">
+                            <span class="profile-icon">🤝</span>
+                            <span>Comunicador</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="startBtn" class="btn btn-primary btn-large">Iniciar Avaliação</button>
+            </div>
+        </div>
+
+        <!-- Tela de Avaliação -->
+        <div id="assessmentScreen" class="screen">
+            <div class="assessment-container">
+                <!-- Header com Logomarca -->
+                <div class="assessment-header">
+                    <div class="assessment-logo">
+                        <img src="logo.png" alt="Loja Flaviano Mendes de Oliveira Nº 43" title="Loja Flaviano Mendes de Oliveira Nº 43">
+                    </div>
+                </div>
+
+                <!-- Barra de Progresso -->
+                <div class="progress-section">
+                    <div class="progress-text">
+                        <span id="currentQuestion">1</span> de <span id="totalQuestions">10</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <div class="progress-percentage">
+                        <span id="progressPercent">10%</span>
+                    </div>
+                </div>
+
+                <!-- Pergunta -->
+                <div class="question-section">
+                    <h2 id="questionText" class="question-text"></h2>
+                </div>
+
+                <!-- Opções de Resposta -->
+                <div class="options-section">
+                    <div id="optionsContainer" class="options-container"></div>
+                </div>
+
+                <!-- Botão Próxima -->
+                <div class="button-section">
+                    <button id="nextBtn" class="btn btn-primary" disabled>Próxima Pergunta</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela de Resultados -->
+        <div id="resultScreen" class="screen">
+            <div class="result-container">
+                <!-- Header de Resultado -->
+                <div class="result-header">
+                    <!-- Logomarca -->
+                    <div class="result-logo">
+                        <img src="logo.png" alt="Loja Flaviano Mendes de Oliveira Nº 43" title="Loja Flaviano Mendes de Oliveira Nº 43">
+                    </div>
+                    
+                    <h1>Seus Resultados</h1>
+                    <p class="result-subtitle">Avaliação de Perfil Comportamental Concluída</p>
+                    <p class="result-loja">Loja Flaviano Mendes de Oliveira Nº 43</p>
+                </div>
+
+                <!-- Perfil Principal -->
+                <div class="primary-profile">
+                    <div class="profile-icon-large" id="primaryIcon"></div>
+                    <h2 id="primaryProfileName"></h2>
+                    <p id="primaryProfileDesc" class="profile-description"></p>
+                </div>
+
+                <!-- Resumo Interpretativo -->
+                <div class="interpretation-section">
+                    <h3>Seu Perfil</h3>
+                    <p id="interpretationText" class="interpretation-text"></p>
+                </div>
+
+                <!-- Gráfico de Barras -->
+                <div class="chart-section">
+                    <h3>Distribuição de Perfis</h3>
+                    <div class="chart-container">
+                        <div id="chartBars" class="chart-bars"></div>
+                    </div>
+                </div>
+
+                <!-- Perfil Secundário -->
+                <div class="secondary-profile">
+                    <h3>Perfil Secundário</h3>
+                    <div class="secondary-profile-info">
+                        <div class="profile-icon-medium" id="secondaryIcon"></div>
+                        <div class="secondary-text">
+                            <h4 id="secondaryProfileName"></h4>
+                            <p id="secondaryProfileDesc" class="profile-description"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botão Refazer -->
+                <div class="button-section result-buttons">
+                    <button id="retakeBtn" class="btn btn-secondary btn-large">Refazer Avaliação</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,436 @@
+{
+  "title": "Avaliação de Perfil Comportamental",
+  "version": "2.0",
+  "profiles": [
+    {
+      "id": "executor",
+      "name": "Executor",
+      "description": "Orientado para resultados, ação, desafios e tomada de decisão."
+    },
+    {
+      "id": "criativo",
+      "name": "Criativo",
+      "description": "Visionário, inovador, estratégico e focado em novas possibilidades."
+    },
+    {
+      "id": "analitico",
+      "name": "Analítico",
+      "description": "Organizado, detalhista, lógico e focado em precisão."
+    },
+    {
+      "id": "comunicador",
+      "name": "Comunicador",
+      "description": "Empático, colaborativo, influente e orientado a relacionamentos."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "text": "Ao iniciar um novo projeto, você tende a:",
+      "options": [
+        { "id": "a", "text": "Definir metas e partir para a execução.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Imaginar novas possibilidades e soluções.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Analisar riscos, dados e requisitos.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Entender as pessoas envolvidas e alinhar expectativas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "O que mais o motiva profissionalmente?",
+      "options": [
+        { "id": "a", "text": "Superar desafios e atingir objetivos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Criar algo novo e inovador.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Garantir qualidade e precisão.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Trabalhar com pessoas e gerar impacto positivo.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Quando precisa tomar uma decisão importante:",
+      "options": [
+        { "id": "a", "text": "Decido rapidamente e ajusto se necessário.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Penso nas oportunidades futuras.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Analiso cuidadosamente todas as informações.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Considero o impacto sobre as pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Em reuniões, normalmente você:",
+      "options": [
+        { "id": "a", "text": "Direciona para decisões e ações.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Apresenta ideias e visões inovadoras.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Questiona detalhes e viabilidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Estimula a participação de todos.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Qual característica mais o representa?",
+      "options": [
+        { "id": "a", "text": "Determinação.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Criatividade.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Organização.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Empatia.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "O que mais o incomoda em um ambiente de trabalho?",
+      "options": [
+        { "id": "a", "text": "Falta de resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Falta de inovação.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Desorganização e erros.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Conflitos interpessoais.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ao enfrentar um problema complexo, você:",
+      "options": [
+        { "id": "a", "text": "Busca uma solução rápida e prática.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Procura abordagens diferentes e inovadoras.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Investiga causas e analisa dados.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Conversa com as pessoas envolvidas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Em uma equipe, você costuma ser a pessoa que:",
+      "options": [
+        { "id": "a", "text": "Impulsiona a execução.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Inspira novas ideias.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Garante a qualidade dos processos.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Promove integração e colaboração.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Qual dessas atividades você prefere?",
+      "options": [
+        { "id": "a", "text": "Liderar um projeto desafiador.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Desenvolver uma nova ideia.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Planejar e estruturar processos.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Facilitar a comunicação entre pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Quando recebe feedback, você valoriza principalmente:",
+      "options": [
+        { "id": "a", "text": "Orientações para melhorar resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Reconhecimento por ideias e inovação.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Informações detalhadas e objetivas.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Comentários construtivos e relacionais.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Como você prefere trabalhar no dia a dia?",
+      "options": [
+        { "id": "a", "text": "Com metas claras e prazos definidos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Com liberdade para explorar novas ideias.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Seguindo processos e procedimentos estabelecidos.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Em uma equipe coesa e bem relacionada.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Diante de um prazo apertado, você:",
+      "options": [
+        { "id": "a", "text": "Aumenta o ritmo e trabalha intensamente até concluir.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Busca soluções criativas para otimizar o processo.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Reorganiza o plano para manter a qualidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Comunica-se com o time para coordenar esforços.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Qual é seu maior ponto forte em situações de pressão?",
+      "options": [
+        { "id": "a", "text": "Capacidade de agir com decisão e objetividade.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Pensamento fora da caixa para encontrar alternativas.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Serenidade para analisar e resolver logicamente.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Habilidade de manter a equipe motivada e coesa.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Seu estilo de liderança é mais próximo de:",
+      "options": [
+        { "id": "a", "text": "Líder direcionador que estabelece direção clara.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Líder inspirador que motiva com visões futuras.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Líder organizador que estrutura e planeja.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Líder facilitador que desenvolve pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ao receber críticas, você tende a:",
+      "options": [
+        { "id": "a", "text": "Focar em como melhorar os resultados futuros.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Considerar as novas perspectivas apresentadas.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Analisar detalhadamente para entender as razões.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Procurar entender as intenções por trás da crítica.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Qual tipo de projeto mais o atrai?",
+      "options": [
+        { "id": "a", "text": "Projetos com objetivos concretos e mensuráveis.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Projetos inovadores e transformadores.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Projetos que requerem planejamento detalhado.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Projetos que envolvem colaboração em equipe.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Na resolução de conflitos, você geralmente:",
+      "options": [
+        { "id": "a", "text": "Busca resolver rapidamente para manter o foco.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Procura uma solução criativa que beneficie todos.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Analisa as causas antes de qualquer ação.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Facilita o diálogo entre as partes.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "O que você considera sucesso profissional?",
+      "options": [
+        { "id": "a", "text": "Atingir metas e entregar resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Criar algo de impacto e significado.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Executar com excelência e precisão.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Construir relacionamentos e influenciar positivamente.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Quando enfrenta resistência às suas ideias, você:",
+      "options": [
+        { "id": "a", "text": "Insiste e busca convencer com argumentos práticos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Reformula a ideia para torná-la mais atraente.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Revisa a proposta com dados e evidências.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Tenta entender as preocupações das outras pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "No desenvolvimento profissional, você busca:",
+      "options": [
+        { "id": "a", "text": "Oportunidades de crescimento e desafios maiores.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Espaço para expressar criatividade e inovação.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Aprofundar expertise e conhecimento técnico.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Desenvolver habilidades de relacionamento e comunicação.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Como você se sente melhor contribuindo em uma tarefa?",
+      "options": [
+        { "id": "a", "text": "Tendo controle e responsabilidade pelos resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Contribuindo com ideias criativas e originais.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Garantindo qualidade, precisão e conformidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Trabalhando com um grupo e apoiando os colegas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Sua relação com regras e procedimentos é:",
+      "options": [
+        { "id": "a", "text": "Usa quando necessário, mas prefere flexibilidade.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Vê como limitações à criatividade.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Vê como essenciais para qualidade e consistência.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Adapta para manter harmonia com o grupo.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Qual ambiente laboral você prospera melhor?",
+      "options": [
+        { "id": "a", "text": "Dinâmico, desafiador e orientado por resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Criativo, flexível e que valoriza inovação.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Estruturado, organizado e previsível.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Colaborativo, inclusivo e com bom relacionamento.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Diante de mudanças organizacionais, você:",
+      "options": [
+        { "id": "a", "text": "Vê como oportunidade de avançar rapidamente.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Imagina possibilidades e novas formas de trabalhar.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Analisa riscos e cria plano de transição.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Comunica-se para alinhar equipe e minimizar resistência.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Qual tipo de reconhecimento mais o motiva?",
+      "options": [
+        { "id": "a", "text": "Reconhecimento por atingir objetivos ambiciosos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Reconhecimento pelas contribuições criativas.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Reconhecimento pelo trabalho bem executado.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Reconhecimento pelo impacto positivo nas pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Em situações de incerteza, você:",
+      "options": [
+        { "id": "a", "text": "Age rapidamente para criar clareza e direção.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Vê possibilidades e oportunidades ocultas.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Busca mais informações antes de decidir.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Procura consultar e alinhar com outras pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Qual é seu maior desafio pessoal no trabalho?",
+      "options": [
+        { "id": "a", "text": "Paciência com processos lentos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Implementar e executar as ideias.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Lidar com ambiguidade e falta de dados.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Tomar decisões difíceis que afetam pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Sua abordagem para solucionar problemas é:",
+      "options": [
+        { "id": "a", "text": "Pragmática e focada em ação imediata.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Exploratória e baseada em experimentação.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Sistemática e baseada em análise profunda.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Colaborativa e busca múltiplas perspectivas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Como você aprende melhor?",
+      "options": [
+        { "id": "a", "text": "Através de prática e aprendizado por experiência.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Através de exploração e descoberta própria.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Através de estudo detalhado e pesquisa.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Através de discussão e aprendizado em grupo.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Qual é sua maior fonte de energia no trabalho?",
+      "options": [
+        { "id": "a", "text": "Conquistar objetivos e superar desafios.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Explorar ideias novas e revolucionárias.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Dominar detalhes e alcançar perfeição.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Conectar-se com pessoas e gerar impacto social.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Quando trabalha em equipe, você costuma:",
+      "options": [
+        { "id": "a", "text": "Assumir liderança e mover o projeto adiante.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Contribuir com visão estratégica e possibilidades.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Garantir planejamento rigoroso e qualidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Facilitar colaboração e construir consenso.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "O que mais o frustra profissionalmente?",
+      "options": [
+        { "id": "a", "text": "Falta de progresso e momentum.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Conformismo e repetição.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Falta de rigor e padrões claros.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Desarmonia e falta de comunicação.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Sua relação com tecnologia e inovação é:",
+      "options": [
+        { "id": "a", "text": "Ferramentas para aumentar produtividade.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Meios para criar novas possibilidades.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Sistemas que melhoram precisão e controle.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Plataformas para melhorar conectividade.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Diante de múltiplas prioridades, você:",
+      "options": [
+        { "id": "a", "text": "Prioriza o que tem maior impacto imediato.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Busca conectar e ver o quadro geral.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Organiza sistematicamente por urgência e importância.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Consulta o time para alinhar prioridades.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Qual é seu grande sonho profissional?",
+      "options": [
+        { "id": "a", "text": "Liderar uma equipe e deixar um legado de resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Criar algo transformador e inovador.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Ser referência de excelência em meu campo.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Fazer diferença na vida das pessoas e comunidade.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Na comunicação com chefes, você prefere:",
+      "options": [
+        { "id": "a", "text": "Objetivo, direto e focado em resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Apresentar visão e possibilidades futuras.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Detalhado, com dados e evidências.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Colaborativo, buscando feedback e alinhamento.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Em um fracasso ou derrota profissional, você:",
+      "options": [
+        { "id": "a", "text": "Reconhece, aprende e segue para frente.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Vê como aprendizado para novas abordagens.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Analisa causas para evitar repetir o erro.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Busca suporte da equipe e aprende juntos.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Qual é sua vantagem competitiva mais forte?",
+      "options": [
+        { "id": "a", "text": "Capacidade de executar e trazer resultados.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Habilidade de inovar e criar alternativas.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Atenção aos detalhes e qualidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Capacidade de conectar e influenciar pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Como você define seu papel em um projeto importante?",
+      "options": [
+        { "id": "a", "text": "Impulsionador e responsável pelos objetivos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Visionário estratégico do projeto.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Garantidor de qualidade e conformidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Integrador e facilitador da equipe.", "profile": "comunicador", "score": 1 }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "No final do dia, o que mais te importa no trabalho?",
+      "options": [
+        { "id": "a", "text": "Saber que fiz progresso e cumpri compromissos.", "profile": "executor", "score": 1 },
+        { "id": "b", "text": "Ter contribuído com algo novo e criativo.", "profile": "criativo", "score": 1 },
+        { "id": "c", "text": "Ter mantido os padrões de qualidade.", "profile": "analitico", "score": 1 },
+        { "id": "d", "text": "Ter feito diferença para as pessoas.", "profile": "comunicador", "score": 1 }
+      ]
+    }
+  ],
+  "resultCalculation": {
+    "method": "sum_scores",
+    "primaryProfile": "highest_score",
+    "secondaryProfile": "second_highest_score",
+    "calculatePercentage": true,
+    "questionsPerAssessment": 10,
+    "randomizeQuestions": true
+  }
+}
